@@ -1,0 +1,10 @@
+{
+  "name": "es6-checkpoint",
+  "version": "1.0.0",
+  "description": "GOMYCODE ES6 Checkpoint — CodeWars katas solved in JavaScript (ES6) by Hakim Athamnia",
+  "author": "Hakim Athamnia",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/run-tests.js"
+  }
+}
